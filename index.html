@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equations</title>
+</head>
+
+<body>
+    <h1>Final Population</h1>
+    <form onsubmit="return false;">
+        <label for="p0">Initial Population (P0):</label>
+        <br>
+        <input type="number" id="p0">
+        <br>
+        <br>
+        <label for="time">Time (t):</label>
+        <br>
+        <input type="number" id="time">
+        <br>
+        <br>
+        <button onclick="calculatePopulation()">Calculate</button>
+    </form>
+
+    <p id="result">Result will appear here.</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
